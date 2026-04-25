@@ -193,7 +193,7 @@ func (conv *Converter) Run(out io.Writer) error {
 	fmt.Fprintf(out, "\t%q\n", "runtime")
 	fmt.Fprintf(out, "\t_ %q\n", "embed")
 	fmt.Fprintln(out)
-	fmt.Fprintf(out, "\t%q\n", "gioui.org/shader")
+	fmt.Fprintf(out, "\t%q\n", "github.com/nanorele/gio-shader")
 	fmt.Fprintf(out, ")\n\n")
 
 	fmt.Fprintf(out, "var (\n")

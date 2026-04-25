@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"sort"
 
-	"gioui.org/shader"
+	shader "github.com/nanorele/gio-shader"
 )
 
 // Metadata contains reflection data about a shader.

@@ -1,4 +1,4 @@
-module gioui.org/shader
+module github.com/nanorele/gio-shader
 
 go 1.16
 

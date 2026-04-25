@@ -6,7 +6,7 @@ import (
 	_ "embed"
 	"runtime"
 
-	"gioui.org/shader"
+	"github.com/nanorele/gio-shader"
 )
 
 var (
